@@ -524,9 +524,9 @@ function updateDisplay() {
                 // วาดรหัสอ้างอิง
                 drawText(ctx, `รหัสอ้างอิง: ${generateUniqueID()}`, 407, 377.5, 38.5, 'DXSCB', '#76737b', 'center', 1.5, 1, 0, 0, 800, 0);
 
-            } else if (bank === 'ทูซีทูพี') {
-                drawImage(ctx, '../assets/image/logo/Meta3.png', 500, 573.7, 53, 53);
-                drawText(ctx, `2c2p(Thailand)`, 564, 613.0, 44.3, 'DBHelvethaicaMonXMed', '#47424e', 'left', 1.5, 3, 0, 0, 1500, 0);
+            } else if (bank === 'NOWEXQR') {
+                drawImage(ctx, '../assets/image/logo/Meta3.png', 555, 573.7, 53, 53);
+                drawText(ctx, `NOWEXQR`, 769, 613.0, 44.3, 'DBHelvethaicaMonXMed', '#47424e', 'right', 1.5, 3, 0, 0, 1500, 0);
                 drawText(ctx, `Biller ID : ${BillerID}`, 769, 662.4, 38.5, 'DXSCB', '#76737b', 'right', 1.5, 1, 0, 0, 800, 0);
                 drawText(ctx, `หมายเลขอ้างอิง 1 : ${number1}`, 769, 703, 39, 'DXSCB', '#76737b', 'right', 1.5, 1, 0, 0, 800, 0);
                 drawText(ctx, `หมายเลขอ้างอิง 2 : ${number2}`, 769, 740, 39, 'DXSCB', '#76737b', 'right', 1.5, 1, 0, 0, 800, 0);
